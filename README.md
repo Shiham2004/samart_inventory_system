@@ -1,2 +1,2 @@
-# samart_inventory_system
+# samart_inventory_sys
 Smart Inventory Management System 
